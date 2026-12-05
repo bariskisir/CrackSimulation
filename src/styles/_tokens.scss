@@ -1,0 +1,24 @@
+$font-ui: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+  sans-serif;
+$font-mono: 'JetBrains Mono', 'SFMono-Regular', 'Cascadia Code', Consolas,
+  'Liberation Mono', monospace;
+
+$bp-xl: 1180px;
+$bp-lg: 980px;
+$bp-md: 760px;
+$bp-sm: 560px;
+$bp-xs: 400px;
+
+@mixin panel {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035), transparent 34%),
+    var(--panel);
+  box-shadow: var(--shadow-panel);
+}
+
+@mixin focus-ring {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}

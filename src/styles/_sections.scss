@@ -1,0 +1,13 @@
+@use 'tokens' as *;
+
+.section {
+  padding-block: 28px;
+  scroll-margin-top: calc(var(--header-height) + 20px);
+}
+
+.live-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 18px;
+  align-items: stretch;
+}

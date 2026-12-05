@@ -1,0 +1,141 @@
+@use 'tokens' as *;
+
+.chart-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(20px, 2.8vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 26%),
+    var(--panel);
+  box-shadow: var(--shadow-panel);
+}
+
+.chart-panel__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.chart-panel__title {
+  margin-top: 11px;
+  color: var(--text);
+  font-size: clamp(24px, 2.7vw, 31px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.chart-panel__canvas {
+  margin-top: 18px;
+}
+
+.chart-panel__canvas svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.chart-grid {
+  stroke: rgba(255, 255, 255, 0.045);
+  stroke-width: 1;
+}
+
+.chart-grid--major {
+  stroke: rgba(255, 255, 255, 0.085);
+}
+
+.chart-grid--vertical {
+  stroke-dasharray: 2 7;
+}
+
+.chart-tick-label {
+  fill: var(--faint);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-variant-numeric: tabular-nums;
+}
+
+.chart-tick-label--y {
+  fill: var(--muted);
+}
+
+.chart-axis-title {
+  fill: var(--faint);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.chart-axis-title--end {
+  text-anchor: end;
+}
+
+.chart-axis-label {
+  fill: var(--faint);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.chart-area {
+  fill: url(#chart-area-fill);
+}
+
+.chart-line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  filter: drop-shadow(0 0 7px rgba(255, 179, 71, 0.35));
+}
+
+.chart-point {
+  fill: var(--accent);
+  stroke: var(--bg);
+  stroke-width: 1.6;
+}
+
+.chart-point--last {
+  fill: #fff1d8;
+  stroke: var(--accent);
+  stroke-width: 2.4;
+  filter: drop-shadow(0 0 9px rgba(255, 179, 71, 0.8));
+}
+
+.chart-last-label {
+  fill: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 550;
+  paint-order: stroke;
+  stroke: var(--bg);
+  stroke-width: 4px;
+}
+
+.chart-empty {
+  fill: var(--faint);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.chart-panel__foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: 24px;
+  margin-top: auto;
+  padding-top: 10px;
+  color: var(--faint);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.02em;
+}

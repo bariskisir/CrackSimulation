@@ -1,0 +1,183 @@
+@use 'tokens' as *;
+
+@media (max-width: $bp-xl) {
+  .live-grid {
+    grid-template-columns: minmax(0, 1.5fr) minmax(300px, 0.95fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: $bp-lg) {
+  .live-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: $bp-md) {
+  .crack-metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .crack-metric:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .recovered {
+    grid-template-columns: 1fr;
+  }
+
+  .break-headline {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .break-headline__stats {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .chart-panel__head,
+  .break-log__head {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+@media (max-width: $bp-sm) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .shell {
+    padding-inline: 18px;
+  }
+
+  .brand {
+    gap: 9px;
+  }
+
+  .brand__mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+  }
+
+  .brand__mark svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .brand__name {
+    font-size: 12px;
+  }
+
+  .site-header__inner {
+    gap: 10px;
+  }
+
+  .brand__text {
+    display: none;
+  }
+
+  .algorithm-switch {
+    margin-left: 0;
+  }
+
+  .algorithm-switch button {
+    padding: 7px 13px;
+  }
+
+  .header-reset span {
+    display: none;
+  }
+
+  .header-reset {
+    padding: 8px;
+  }
+
+  .section {
+    padding-block: 22px;
+  }
+
+  .target-card {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  .target-card__head {
+    gap: 12px;
+  }
+
+  .target-card__title {
+    font-size: 32px;
+  }
+
+  .target-status {
+    padding: 7px 9px;
+    font-size: 8px;
+  }
+
+  .target-card__modulus-block {
+    padding: 14px;
+  }
+
+  .target-card__modulus {
+    font-size: clamp(20px, 6.6vw, 28px);
+  }
+
+  .target-meta__item {
+    padding: 11px 12px;
+  }
+
+  .break-headline {
+    padding: 14px;
+  }
+
+  .target-card__foot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .chart-panel,
+  .break-log {
+    border-radius: 20px;
+  }
+
+  .chart-panel {
+    padding: 18px;
+  }
+
+  .break-log__head {
+    padding: 18px;
+  }
+
+  .break-log__count {
+    font-size: 32px;
+  }
+
+  .break-table {
+    min-width: 760px;
+  }
+
+  .error-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .site-footer {
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: $bp-xs) {
+  .break-headline__time {
+    font-size: 25px;
+  }
+
+  .algorithm-switch button {
+    padding: 7px 10px;
+  }
+}
